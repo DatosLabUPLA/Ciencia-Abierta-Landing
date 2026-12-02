@@ -16,13 +16,13 @@ const DatosInvestigacionData = [
         "name": "Figshare",
         "imagePath": FigshareImage,
         "externalURL": "https://figshare.com/",
-        "description": "Repositorio en línea que permite a investigadores almacenar, compartir y publicar diversos tipos de resultados científicos, como artículos, conjuntos de datos, imágenes, videos y presentaciones. Promueve la ciencia abierta al proporcionar DOI para cada material depositado, garantizando su citabilidad y acceso público."
+        "description": "Repositorio en línea que permite a investigadores/as almacenar, compartir y publicar diversos tipos de resultados científicos, como artículos, conjuntos de datos, imágenes, videos y presentaciones. Promueve la ciencia abierta al proporcionar DOI para cada material depositado, garantizando su citabilidad y acceso público."
     },
     {
         "name": "FAIRsharing",
         "imagePath": FAIRsharingImage,
         "externalURL": "https://fairsharing.org/",
-        "description": "Directorio de estándares, bases de datos y políticas relacionadas con la gestión de datos científicos, alineado con los principios FAIR (Findable, Accessible, Interoperable, Reusable). Apoya a investigadores y organizaciones en la adopción de buenas prácticas para la gestión de datos."
+        "description": "Directorio de estándares, bases de datos y políticas relacionadas con la gestión de datos científicos, alineado con los principios FAIR (Findable, Accessible, Interoperable, Reusable). Apoya a investigadores/as y organizaciones en la adopción de buenas prácticas para la gestión de datos."
     },
     {
         "name": "Portal de Datos Abiertos del Gobierno de Chile",

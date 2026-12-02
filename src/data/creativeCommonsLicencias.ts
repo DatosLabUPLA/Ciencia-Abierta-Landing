@@ -11,7 +11,7 @@ const CreativeCommonsData = [
         "name": "CC BY",
         "imagePath": CCBYImage,
         "description": "Permite cualquier uso de la obra (incluyendo comercial, no comercial y adaptaciones), siempre que se dé crédito al autor/a. Es considerada la licencia más abierta.",
-        "example": "Un/a fotógrafo/a sube imágenes a Internet con <strong>CC BY</strong>. Cualquiera puede usarlas en blogs, anuncios o libros, e incluso editarlas, siempre que mencionen la autoría del fotógrafo/a."
+        "example": "Un/a fotógrafo/a sube imágenes a Internet con <strong>CC BY</strong>. Cualquier persona puede usarlas en blogs, anuncios o libros, e incluso editarlas, siempre que mencione su autoría."
     },
     {
         "name": "CC BY-SA",
@@ -29,13 +29,13 @@ const CreativeCommonsData = [
         "name": "CC BY-NC",
         "imagePath": CCBYNCImage,
         "description": "Permite la modificación y distribución, pero sólo con fines no comerciales y siempre con atribución.",
-        "example": "Una obra digital es publicada bajo la licencia <strong>CC BY-NC</strong> en un portafolio en línea, y cualquiera puede usarla para fines personales o educativos, e incluso modificarla o prohibir futuras modificaciones, pero no se permite su distribución comercial, como usar la ilustración en posters, estampados o tazas para venderlas."
+        "example": "Una obra digital es publicada bajo la licencia <strong>CC BY-NC</strong> en un portafolio en línea, y cualquier persona puede usarla para fines personales o educativos, e incluso modificarla o prohibir futuras modificaciones, pero no se permite su distribución comercial, como usar la ilustración en posters, estampados o tazas para venderlas."
     },
     {
         "name": "CC BY-NC-SA",
         "imagePath": CCBYNCSAImage,
         "description": "Permite crear obras derivadas o modificaciones sin fines comerciales, siempre y cuando después sean distribuidas bajo la misma licencia que la original.",
-        "example": "Un/a desarrollador/a crea una aplicación móvil de aprendizaje de matemáticas y la hace disponible bajo <strong>CC BY-NC-SA</strong>. Un/a estudiante de programación puede modificar el código para agregar nuevas funciones o traducir la app a otro idioma, pero si quiere distribuirla no podrá ser con propósitos comerciales y la versión modificada también deberá publicarse con <strong>CC BY-NC-SA</strong>, permitiendo que otros/as la sigan editando y usando bajo las mismas condiciones."
+        "example": "Un/a desarrollador/a crea una aplicación móvil de aprendizaje de matemáticas y la hace disponible bajo <strong>CC BY-NC-SA</strong>. Un/a estudiante de programación puede modificar el código para agregar nuevas funciones o traducir la app a otro idioma, pero si quiere distribuirla no podrá ser con propósitos comerciales y la versión modificada también deberá publicarse con <strong>CC BY-NC-SA</strong>, permitiendo que otras personas la sigan editando y usando bajo las mismas condiciones."
     },
     {
         "name": "CC BY-NC-ND",

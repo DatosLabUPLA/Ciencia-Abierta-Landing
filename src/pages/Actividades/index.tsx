@@ -1,10 +1,11 @@
 // Core Dependencies
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 
 // Components
 import Actividad from "@/components/Actividad";
-import DescripcionActividadModal, { IDescripcionActividad } from "@/components/DescripcionActividadModal";
+import DescripcionActividadModal from "@/components/DescripcionActividadModal";
+import type { IDescripcionActividad } from "@/components/DescripcionActividadModal";
 
 // Constants
 import { delayChildrenVariant } from "@/constants/animate-presence-variants";
@@ -18,8 +19,14 @@ import styles from "./index.module.scss";
 const Actividades = () => {
     const [selectedPost, setSelectedPost] = useState<IDescripcionActividad>();
 
+    // Más reciente primero, sin importar el orden en que estén en el archivo de datos
+    const actividadesOrdenadas = useMemo(
+        () => [...ActividadesData].sort((a, b) => b.sortDate.localeCompare(a.sortDate)),
+        []
+    );
+
     return (
-        <motion.div 
+        <motion.div
             initial = "hidden"
             whileInView = "visible"
             variants = {delayChildrenVariant}
@@ -27,9 +34,9 @@ const Actividades = () => {
             className = {styles["actividades__container"]}
         >
             {
-                ActividadesData.map(
+                actividadesOrdenadas.map(
                     (actividad) => (
-                        <Actividad 
+                        <Actividad
                             key = {actividad.name}
                             name = {actividad.name}
                             date = {actividad.date}

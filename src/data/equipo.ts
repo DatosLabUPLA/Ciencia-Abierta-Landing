@@ -31,7 +31,7 @@ const MiembrosEquipo = [
     },
     {
         "profileImage": null,
-        "position": "Asistente Administrativo",
+        "position": "Asistente Administrativa",
         "fullName": "Natalia Muñoz",
         "socialNetworks": []
     }

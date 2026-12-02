@@ -51,13 +51,13 @@ const RepositoriosData = [
         "name": "Preprints.org",
         "imagePath": PreprintsImage,
         "externalURL": "https://www.preprints.org",
-        "description": "Plataforma multidisciplinaria para la publicación de preprints, que permite a los investigadores compartir sus hallazgos antes de la revisión por pares. Fomenta la ciencia abierta y el acceso temprano al conocimiento."
+        "description": "Plataforma multidisciplinaria para la publicación de preprints, que permite a la comunidad investigadora compartir sus hallazgos antes de la revisión por pares. Fomenta la ciencia abierta y el acceso temprano al conocimiento."
     },
     {
         "name": "Redalyc",
         "imagePath": RedalycImage,
         "externalURL": "https://www.redalyc.org",
-        "description": "Sistema de información académica que indexa revistas científicas de Acceso Abierto en Iberoamérica. Su modelo promueve la publicación sin costos para autores ni lectores, priorizando la calidad editorial."
+        "description": "Sistema de información académica que indexa revistas científicas de Acceso Abierto en Iberoamérica. Su modelo promueve la publicación sin costos para autores/as ni lectores/as, priorizando la calidad editorial."
     },
     {
         "name": "ROAD (Directory of Open Access Scholarly Resources)",
@@ -69,7 +69,7 @@ const RepositoriosData = [
         "name": "Zenodo",
         "imagePath": ZenodoImage,
         "externalURL": "https://zenodo.org/",
-        "description": "Repositorio de datos y documentos científicos desarrollado por el CERN, que permite a investigadores compartir publicaciones, conjuntos de datos y software con acceso abierto y preservación a largo plazo."
+        "description": "Repositorio de datos y documentos científicos desarrollado por el CERN, que permite a investigadores/as compartir publicaciones, conjuntos de datos y software con acceso abierto y preservación a largo plazo."
     }
 ] as const;
 

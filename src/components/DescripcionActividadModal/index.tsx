@@ -15,6 +15,7 @@ export interface IDescripcionActividad {
     date: string;
     imagePath?: string;
     description: string;
+    links?: { label: string; href: string }[];
 }
 
 interface IDescripcionActividadModal {
@@ -26,16 +27,17 @@ const DescripcionActividadModal = ({
     actividad,
     handleCloseModal
 }: IDescripcionActividadModal) => {
-    const   {    
+    const   {
         name,
         date,
+        links,
         imagePath,
         description
     } = actividad;
 
     return (
         <ModalWrapper handleCloseModal = {handleCloseModal}>
-            <div 
+            <div
                 onClick = {(event) => event.stopPropagation()}
                 className = {styles["descripcion-actividad-modal__container"]}
             >
@@ -47,11 +49,11 @@ const DescripcionActividadModal = ({
                                 iconLibrary = "FaIcons"
                                 iconName = "FaRegCalendar"
                                 customClass = {styles["actividad-date__icon"]}
-                            /> 
+                            />
                             {date}
                         </span>
                     </div>
-                    <CustomButton 
+                    <CustomButton
                         buttonText = "Cerrar"
                         iconName = "IoMdClose"
                         iconLibrary = "IoIcons"
@@ -59,10 +61,33 @@ const DescripcionActividadModal = ({
                         customClassName = {styles["header-close__button"]}
                     />
                 </div>
-                <div className = {styles["descripcion-actividad__container"]}>             
+                <div className = {styles["descripcion-actividad__container"]}>
                     <h1 className = {styles["descripcion-actividad__title"]}>{name}</h1>
                     <Markdown>{description}</Markdown>
-                    <img src = {imagePath ?? LogoImage} alt = "actividad-image" />
+                    {
+                        links && links.length > 0 &&
+                        <div className = {styles["actividad-links__container"]}>
+                            <span className = {styles["actividad-links__title"]}>Más información</span>
+                            <ul>
+                            {
+                                links.map(
+                                    (link) => (
+                                        <li key = {link.href}>
+                                            <a
+                                                href = {link.href}
+                                                target = "_blank"
+                                                rel = "noopener noreferrer"
+                                            >
+                                                {link.label}
+                                            </a>
+                                        </li>
+                                    )
+                                )
+                            }
+                            </ul>
+                        </div>
+                    }
+                    <img src = {imagePath ?? LogoImage} alt = {name} />
                 </div>
             </div>
         </ModalWrapper>
