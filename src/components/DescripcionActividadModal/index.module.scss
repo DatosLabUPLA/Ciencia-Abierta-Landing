@@ -4,7 +4,7 @@
     max-height: 95%;
     min-height: 40%;
     cursor: default;
-    flex-direction: column;     
+    flex-direction: column;
     background-color: #FFFFFF;
     .descripcion-actividad-header__container {
         width: 100%;
@@ -67,6 +67,39 @@
             font-size: 18px;
             text-align: justify;
         }
+        ul {
+            margin: 0;
+            display: flex;
+            row-gap: 8px;
+            padding-left: 25px;
+            flex-direction: column;
+            li {
+                font-size: 18px;
+                text-align: justify;
+            }
+        }
+        .actividad-links__container {
+            display: flex;
+            row-gap: 8px;
+            padding: 15px 20px;
+            flex-direction: column;
+            box-sizing: border-box;
+            background-color: #F2F9FC;
+            border-left: 4px solid #0099cc;
+            .actividad-links__title {
+                font-size: 18px;
+                font-weight: 700;
+                color: #0099cc;
+            }
+            a {
+                color: #0099cc;
+                word-break: break-word;
+                text-decoration: underline;
+                &:hover {
+                    color: #006f94;
+                }
+            }
+        }
     }
 
     @media (max-width: 768px) {
@@ -79,7 +112,9 @@
             .descripcion-actividad__title {
                 font-size: 30px;
             }
-            p {
+            p,
+            ul li,
+            .actividad-links__container .actividad-links__title {
                 font-size: 15px;
             }
         }

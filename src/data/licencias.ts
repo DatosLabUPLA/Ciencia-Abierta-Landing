@@ -8,13 +8,13 @@ const LicenciasData = [
         "name": "Creative Commons",
         "imagePath": CreativeCommonsImage,
         "externalURL": "https://creativecommons.org",
-        "description": "Es una organización sin fines de lucro que proporciona licencias estandarizadas para facilitar el acceso y reutilización de obras creativas y académicas. Sus licencias permiten a los autores definir permisos de uso, modificación y distribución, equilibrando derechos de autor y acceso abierto. Son ampliamente utilizadas en ciencia, educación y cultura digital para fomentar la difusión del conocimiento."
+        "description": "Es una organización sin fines de lucro que proporciona licencias estandarizadas para facilitar el acceso y reutilización de obras creativas y académicas. Sus licencias permiten a las personas autoras definir permisos de uso, modificación y distribución, equilibrando derechos de autor y acceso abierto. Son ampliamente utilizadas en ciencia, educación y cultura digital para fomentar la difusión del conocimiento."
     },
     {
         "name": "Creative Commons License Chooser",
         "imagePath": CreativeCommonsChooserImage,
         "externalURL": "https://chooser-beta.creativecommons.org/",
-        "description": "Herramienta interactiva que ayuda a los creadores a seleccionar la licencia de Creative Commons más adecuada para compartir su trabajo. Proporciona una guía sencilla sobre los permisos y restricciones de cada licencia, facilitando la adopción de modelos de acceso abierto."
+        "description": "Herramienta interactiva que ayuda a quienes crean contenido a seleccionar la licencia de Creative Commons más adecuada para compartir su trabajo. Proporciona una guía sencilla sobre los permisos y restricciones de cada licencia, facilitando la adopción de modelos de acceso abierto."
     },
     {
         "name": "Copyleft Guide",

@@ -16,7 +16,7 @@ const ProyectoCienciaAbierta = () => {
             <Direccion />
             <h1 className = {styles["seccion-proyecto-ciencia-abierta__title"]}>Equipo de gestión</h1>
             <Equipo />
-            <h1 className = {styles["seccion-proyecto-ciencia-abierta__title"]}>Colaboradores</h1>
+            <h1 className = {styles["seccion-proyecto-ciencia-abierta__title"]}>Instituciones colaboradoras</h1>
             <Alianzas />
         </div>
     );

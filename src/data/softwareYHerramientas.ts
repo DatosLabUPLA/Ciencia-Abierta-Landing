@@ -9,7 +9,7 @@ const SoftwareYHerramientasData = [
         "name": "Free Software Foundation (FSF)",
         "imagePath": FSFImage,
         "externalURL": "https://www.fsf.org/",
-        "description": "Fundación dedicada a la promoción del software libre y los derechos de los usuarios sobre la tecnología. Apoya el desarrollo de software bajo licencias libres, como la GPL, y defiende principios como la libertad de uso, modificación y distribución del mismo."
+        "description": "Fundación dedicada a la promoción del software libre y los derechos de las personas usuarias sobre la tecnología. Apoya el desarrollo de software bajo licencias libres, como la GPL, y defiende principios como la libertad de uso, modificación y distribución del mismo."
     },
     {
         "name": "GitHub",
