@@ -34,6 +34,18 @@ const MiembrosEquipo = [
         "position": "Asistente Administrativa",
         "fullName": "Natalia Muñoz",
         "socialNetworks": []
+    },
+    {
+        "profileImage": null,
+        "position": "Diseñador gráfico",
+        "fullName": "Marco Sanhueza",
+        "socialNetworks": []
+    },
+    {
+        "profileImage": null,
+        "position": "Diseñador gráfico",
+        "fullName": "Marco Sanhueza",
+        "socialNetworks": []
     }
 ] as const;
 
