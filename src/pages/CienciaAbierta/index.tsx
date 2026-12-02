@@ -26,7 +26,7 @@ const CienciaAbierta = () => {
                     className = {styles["ciencia-abierta__title-container"]}
                 >
                     <h1 className = {styles["ciencia-abierta__title"]}>Ciencia Abierta</h1>
-                    <h3 className = {styles["ciencia-abierta__slogan"]}>Conocimiento sin barreras, innovación sin límites</h3>
+                    <h3 className = {styles["ciencia-abierta__slogan"]}>Construyendo una Cultura Institucional de Ciencia Abierta en la Universidad de Playa Ancha</h3>
                     <CustomLink 
                         linkText = "Saber más"
                         customClassName = {styles["ciencia-abierta-referencia_link"]}

@@ -40,12 +40,6 @@ const MiembrosEquipo = [
         "position": "Diseñador gráfico",
         "fullName": "Marco Sanhueza",
         "socialNetworks": []
-    },
-    {
-        "profileImage": null,
-        "position": "Diseñador gráfico",
-        "fullName": "Marco Sanhueza",
-        "socialNetworks": []
     }
 ] as const;
 
