@@ -7,6 +7,7 @@ import SeminarioEtica2025Image from "@/assets/actividades/seminario_etica_2025.j
 import PlanCapacitacion2026Image from "@/assets/actividades/plan_capacitacion_2026.png";
 import CapacitacionesOrcid2025Image from "@/assets/actividades/capacitaciones_orcid_2025.jpg";
 import CapacitacionesOrcid2026Image from "@/assets/actividades/capacitaciones_orcid_2026.png";
+import DiplomadoCienciaAbierta2026Image from "@/assets/actividades/diplomado_ciencia_abierta_2026.jpg";
 
 export interface IActividadLink {
     label: string;
@@ -125,6 +126,13 @@ const ActividadesData: IActividadData[] = [
             { label: "Nota en upla.cl", href: "https://upla.cl/noticias/2026/06/24/foro-abordo-los-desafios-de-la-gestion-monitoreo-y-evaluacion-de-la-actividad-cientifica-desde-el-conocimiento-abierto/" },
             { label: "Reel en Instagram", href: "https://www.instagram.com/reel/DZ-tbrHS4pF/" }
         ]
+    },
+    {
+        name: "UPLA da inicio a la primera versión de su Diplomado en Ciencia Abierta",
+        date: "3 de diciembre, 2026",
+        sortDate: "2026-12-03",
+        imagePath: DiplomadoCienciaAbierta2026Image,
+        description: "El **Proyecto InES Ciencia Abierta** de la **Universidad de Playa Ancha (UPLA)** dio inicio a la primera versión intensiva del **Diplomado en Ciencia Abierta** (Decreto Exento N.° 1281/2026). El programa, dictado en modalidad **100 % virtual** y con una duración de **cinco semanas**, busca entregar herramientas para abrir el conocimiento, conectar la ciencia con la sociedad y responder a las actuales exigencias de **ANID** y **UNESCO**.\n\nEsta primera edición es de carácter **gratuito** y combina horas de docencia directa sincrónica con trabajo autónomo a lo largo de cinco módulos formativos:\n\n- **Módulo 1:** Ecosistema CTCI y Ciencia Abierta.\n- **Módulo 2:** Ética de la Investigación y Políticas de Ciencia Abierta.\n- **Módulo 3:** Publicación en Acceso Abierto.\n- **Módulo 4:** Gestión de Datos Abiertos de Investigación.\n- **Módulo 5:** Ciencia Ciudadana.\n\nCon el desarrollo de este programa, la institución avanza en la consolidación de capacidades internas y regionales para promover prácticas científicas más transparentes, colaborativas y sostenibles."
     }
 ];
 
