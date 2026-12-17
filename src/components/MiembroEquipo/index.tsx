@@ -7,7 +7,7 @@ import styles from "./index.module.scss";
 interface IMiembroEquipo {
     fullName: string;
     position: string;
-    socialNetworks: string[];
+    socialNetworks: readonly string[];
     profileImage: string | null;
 }
 

@@ -6,7 +6,7 @@ interface IRutasPublicacionItem {
     color: string;
     description: string;
     shortDescription: string;
-    characteristics: string[]
+    characteristics: readonly string[]
 }
 
 const RutaPublicacionItem = ({

@@ -4,7 +4,7 @@ import styles from "./index.module.scss";
 
 export interface IBeneficiosItem {
     name: string;
-    benefits: string[];
+    benefits: readonly string[];
     SVG: FunctionComponent<SVGProps<SVGSVGElement>>;
 }
 

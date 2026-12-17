@@ -13,7 +13,7 @@ interface IDetalleRecursos {
     title: string;
     description: string;
     exampleTitle: string;
-    exampleItemsData: IDetalleRecursosItem[];
+    exampleItemsData: readonly IDetalleRecursosItem[];
 }
 
 const DetalleRecursos = ({
